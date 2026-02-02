@@ -1,0 +1,11 @@
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\bin\Debug\SimpleCalculator.exe.config
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\bin\Debug\SimpleCalculator.exe
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\bin\Debug\SimpleCalculator.pdb
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\obj\Debug\SimpleCalculator.csproj.AssemblyReference.cache
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\obj\Debug\SimpleCalculator.Form1.resources
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\obj\Debug\SimpleCalculator.Properties.Resources.resources
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\obj\Debug\SimpleCalculator.csproj.GenerateResource.cache
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\obj\Debug\SimpleCalculator.csproj.CoreCompileInputs.cache
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\obj\Debug\SimpleCalculator.exe
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\obj\Debug\SimpleCalculator.pdb
+Z:\2025-2026\3 курс\33ИС\Уколов Касаточкин\Уколов\SimpleCalculator\SimpleCalculator\obj\Debug\SimpleCalculator.exe.config
